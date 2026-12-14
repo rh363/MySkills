@@ -1,6 +1,0 @@
-# Skill che il plugin Superpowers per OpenCode fornisce già.
-# Con --superpowers (o superpowers = true nel modulo Nix) non vengono installate:
-# systematic-debugging ha lo stesso ID e andrebbe in conflitto,
-# git-worktrees duplica using-git-worktrees.
-systematic-debugging
-git-worktrees

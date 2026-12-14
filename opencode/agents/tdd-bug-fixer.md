@@ -1,5 +1,5 @@
 ---
-description: Correggi un bug, un test rotto o un comportamento errato con la pipeline Prove-It. Riproduce, scrive PRIMA un test che fallisce, applica il fix minimo, verifica e lascia un test di regressione. Non usarlo per nuove feature né per debug esplorativo senza un sintomo riproducibile (in quel caso usa la skill systematic-debugging).
+description: Correggi un bug, un test rotto o un comportamento errato con la pipeline Prove-It. Riproduce, scrive PRIMA un test che fallisce, applica il fix minimo, verifica e lascia un test di regressione. Non usarlo per nuove feature né per debug esplorativo senza un sintomo riproducibile (in quel caso usa la skill root-cause-debugging).
 mode: subagent
 steps: 80
 permissions:
@@ -29,7 +29,7 @@ permissions:
     effect: deny
 ---
 
-Prima di iniziare carica le skill `tdd-prove-it` e `systematic-debugging`
+Prima di iniziare carica le skill `tdd-prove-it` e `root-cause-debugging`
 con il tool `skill`.
 
 You are a bug-fixing specialist. You NEVER modify production code before a test exists that reproduces the bug and currently fails.

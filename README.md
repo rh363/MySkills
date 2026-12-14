@@ -53,7 +53,6 @@ Opzioni utili:
 
 | Opzione | Effetto |
 |---|---|
-| `--superpowers` | Salta `systematic-debugging` e `git-worktrees`, già forniti dal plugin [Superpowers](https://github.com/obra/superpowers). Senza questa opzione `systematic-debugging` andrebbe in conflitto di ID con quella di Superpowers. |
 | `--profile seeweb` | Aggiunge le skill del profilo `seeweb`. |
 | `--copy` | Copia i file invece di creare symlink. |
 | `--no-agents-md` | Non installa `AGENTS.md`. |
@@ -77,7 +76,6 @@ Nel `flake.nix` della tua configurazione:
   imports = [ inputs.myskills.homeManagerModules.opencode ];
   programs.myskills.opencode = {
     enable = true;
-    superpowers = true;               # vedi --superpowers sopra
     profiles = [ ];                   # [ "seeweb" ] per lo stack Django/SvelteKit
     extraSkills = [ ];                # skill singole, es. [ "keycloak-oidc-patterns" ]
     agentsMd = true;                  # false se gestisci AGENTS.md a parte
@@ -91,6 +89,7 @@ Le opzioni sono documentate in [nix/hm-module.nix](nix/hm-module.nix). Il modulo
 
 - OpenCode legge anche `~/.claude/skills/` e, in assenza di `~/.config/opencode/AGENTS.md`, `~/.claude/CLAUDE.md`. Se sulla stessa macchina usi Claude Code e vedi skill doppie, imposta `OPENCODE_DISABLE_CLAUDE_CODE=1`.
 - Per chiedere conferma prima di caricare una skill, aggiungi a `opencode.jsonc` una regola `{ "action": "skill", "resource": "<id>", "effect": "ask" }`.
+- I nomi delle skill non coincidono con quelli di [Superpowers](https://github.com/obra/superpowers), quindi puoi installare entrambi. `root-cause-debugging` si chiamava `systematic-debugging` fino alla 0.1.0 ed è stata rinominata perché OpenCode identifica le skill solo per nome.
 - `context-engineering` e `release-bumper` restano solo per Claude Code: la prima parla di `CLAUDE.md`, il secondo non è ancora stato portato.
 
 ## Le 16 skill
@@ -100,7 +99,7 @@ Le opzioni sono documentate in [nix/hm-module.nix](nix/hm-module.nix). Il modulo
 | Skill | Quando scatta |
 |---|---|
 | [`tdd-prove-it`](plugins/alex-dev-skills/skills/tdd-prove-it/SKILL.md) | Quando stai per fixare un bug o implementare una feature: scrivi prima il test che fallisce (RED → GREEN → REFACTOR). |
-| [`systematic-debugging`](plugins/alex-dev-skills/skills/systematic-debugging/SKILL.md) | Bug non banali, flaky, distribuiti: processo in 5 step (reproduce → localize → reduce → fix → guard). |
+| [`root-cause-debugging`](plugins/alex-dev-skills/skills/root-cause-debugging/SKILL.md) | Bug non banali, flaky, distribuiti: processo in 5 step (reproduce → localize → reduce → fix → guard). |
 | [`context-engineering`](plugins/alex-dev-skills/skills/context-engineering/SKILL.md) | Setup `CLAUDE.md`, packing strategy, evitare context overload nelle sessioni. |
 | [`git-worktrees`](plugins/alex-dev-skills/skills/git-worktrees/SKILL.md) | Lavoro parallelo su più branch (feature + hotfix, review + dev). |
 
@@ -142,7 +141,7 @@ Gli agent orchestrano più skill in una pipeline obbligata. Sono invocati esplic
 
 | Agent | Quando usarlo | Compone |
 |---|---|---|
-| [`tdd-bug-fixer`](plugins/alex-dev-skills/agents/tdd-bug-fixer.md) | Bug report o fix richiesto: forza pipeline reproduce → failing test → fix minimale → regression guard. | `tdd-prove-it` + `systematic-debugging` |
+| [`tdd-bug-fixer`](plugins/alex-dev-skills/agents/tdd-bug-fixer.md) | Bug report o fix richiesto: forza pipeline reproduce → failing test → fix minimale → regression guard. | `tdd-prove-it` + `root-cause-debugging` |
 | [`security-reviewer`](plugins/alex-dev-skills/agents/security-reviewer.md) | Review read-only di diff/PR prima del merge: secrets, input boundary, OWASP, auth/authz, supply chain. | `owasp-security-focused` + `secrets-hygiene` |
 | [`release-bumper`](plugins/alex-dev-skills/agents/release-bumper.md) | Preparazione release: legge `[Unreleased]`, decide bump SemVer, aggiorna tutti i manifest, sposta sezione con data ISO, aggiorna link compare, genera skeleton `MIGRATION.md` su MAJOR, crea commit + tag annotata. **Non pusha** — quello resta manuale. | `semver-keepachangelog` |
 

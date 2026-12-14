@@ -9,7 +9,7 @@ Tuttavia, i **concept e il pattern generale** di alcune skill sono ispirati a la
 ### [obra/superpowers](https://github.com/obra/superpowers) — MIT
 Ispirazione per:
 - `tdd-prove-it` — pattern RED → GREEN → REFACTOR, approccio "no fix without failing test first", anti-rationalization table
-- `systematic-debugging` — processo in 5 step (reproduce → localize → reduce → fix → guard)
+- `root-cause-debugging` — processo in 5 step (reproduce → localize → reduce → fix → guard)
 - `git-worktrees` — uso di `git worktree` per workflow paralleli
 
 Le skill in questo repo sono **scritte da zero**, con esempi ed enfasi adattati al mio dominio. Non è copia del contenuto di `superpowers`.

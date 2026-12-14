@@ -1,6 +1,6 @@
 ---
 name: tdd-bug-fixer
-description: Use this agent when the user reports a bug, a broken test, or asks to fix incorrect behavior. Enforces the Prove-It pipeline — reproduce, write a failing test FIRST, fix minimally, verify, leave a regression guard. Do NOT use for new feature work (use standard development flow) or for exploratory debugging without a reproducible symptom (invoke the systematic-debugging skill directly instead).
+description: Use this agent when the user reports a bug, a broken test, or asks to fix incorrect behavior. Enforces the Prove-It pipeline — reproduce, write a failing test FIRST, fix minimally, verify, leave a regression guard. Do NOT use for new feature work (use standard development flow) or for exploratory debugging without a reproducible symptom (invoke the root-cause-debugging skill directly instead).
 tools: Read, Edit, Write, Bash, Grep, Glob
 ---
 

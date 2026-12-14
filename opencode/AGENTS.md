@@ -15,7 +15,7 @@ commenti nel codice in inglese.
    o schema dati.
 3. **TDD sempre.** Test che fallisce → fix minimo → test verdi → refactor.
    Skill: `tdd-prove-it`. Per i bug: agent `tdd-bug-fixer`.
-4. **Debug con metodo**, mai a tentativi: skill `systematic-debugging`.
+4. **Debug con metodo**, mai a tentativi: skill `root-cause-debugging`.
 5. **Verifica prima di dire "fatto".** Mostra l'output reale dei comandi
    (`go test ./...`, `go vet ./...`, `golangci-lint run`). Niente "dovrebbe
    funzionare".

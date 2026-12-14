@@ -1,9 +1,9 @@
 ---
-name: systematic-debugging
+name: root-cause-debugging
 description: Usa questa skill quando devi investigare un bug non banale — comportamento anomalo in produzione, test flaky, errori intermittenti, problemi distribuiti (Celery, Kubernetes, Traefik, code async). Enforce un processo in 5 step (reproduce → localize → reduce → fix → guard) che evita guess-and-check e fix cosmetici.
 ---
 
-# Systematic Debugging
+# Root-Cause Debugging
 
 ## Principio
 

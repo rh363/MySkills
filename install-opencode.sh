@@ -5,7 +5,6 @@
 #
 #   --profile NOME   aggiunge le skill di opencode/profiles/NOME.txt
 #                    (ripetibile; "core" è sempre incluso)
-#   --superpowers    salta le skill già fornite dal plugin Superpowers
 #   --copy           copia i file invece di creare symlink
 #   --no-agents-md   non installa AGENTS.md globale
 #   --force          sovrascrive un AGENTS.md esistente (ne fa un backup .bak)
@@ -25,19 +24,17 @@ DEST="${OPENCODE_CONFIG_DIR:-${XDG_CONFIG_HOME:-$HOME/.config}/opencode}"
 MANIFEST="$DEST/.myskills-manifest"
 
 profiles=(core)
-superpowers=0
 mode="link"
 agents_md=1
 force=0
 dry_run=0
 uninstall=0
 
-usage() { sed -n '2,17p' "$0" | sed 's/^# \{0,1\}//'; }
+usage() { sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'; }
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --profile)      profiles+=("${2:?--profile richiede un nome}"); shift 2 ;;
-    --superpowers)  superpowers=1; shift ;;
     --copy)         mode=copy; shift ;;
     --no-agents-md) agents_md=0; shift ;;
     --force)        force=1; shift ;;
@@ -109,12 +106,8 @@ for p in "${profiles[@]}"; do
   [[ -f "$OC_SRC/profiles/$p.txt" ]] || { echo "Profilo non trovato: $p (vedi opencode/profiles/)" >&2; exit 1; }
 done
 
-# Skill da installare: unione dei profili, meno le sovrapposizioni con Superpowers.
+# Skill da installare: unione dei profili.
 mapfile -t skills < <(for p in "${profiles[@]}"; do read_list "$OC_SRC/profiles/$p.txt"; done | sort -u)
-if [[ $superpowers -eq 1 ]]; then
-  mapfile -t skip < <(read_list "$OC_SRC/profiles/superpowers-overlap.txt")
-  mapfile -t skills < <(printf '%s\n' "${skills[@]}" | grep -vxF -f <(printf '%s\n' "${skip[@]}"))
-fi
 
 for s in "${skills[@]}"; do
   [[ -f "$SKILLS_SRC/$s/SKILL.md" ]] || { echo "Skill inesistente: $s" >&2; exit 1; }

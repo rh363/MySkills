@@ -21,7 +21,7 @@ let
   failed = settings: builtins.filter (a: !a.assertion) (evalWith settings).assertions;
 
   default = files { enable = true; };
-  withSp = files { enable = true; superpowers = true; profiles = [ "seeweb" ]; agentsMd = false; };
+  withSeeweb = files { enable = true; profiles = [ "seeweb" ]; agentsMd = false; };
   bad = failed { enable = true; extraSkills = [ "does-not-exist" ]; };
 
   expect = cond: msg: if cond then "ok: ${msg}" else throw "hm-module test fallito: ${msg}";
@@ -32,9 +32,9 @@ let
     (expect (builtins.elem "opencode/AGENTS.md" default) "AGENTS.md installato di default")
     (expect (builtins.elem "opencode/agents/tdd-bug-fixer.md" default) "agent installati")
     (expect (!builtins.elem "opencode/skills/hexagonal-python-django" default) "seeweb è opt-in")
-    (expect (builtins.elem "opencode/skills/hexagonal-python-django" withSp) "profilo seeweb")
-    (expect (!builtins.elem "opencode/skills/systematic-debugging" withSp) "superpowers salta i duplicati")
-    (expect (!builtins.elem "opencode/AGENTS.md" withSp) "agentsMd = false")
+    (expect (builtins.elem "opencode/skills/hexagonal-python-django" withSeeweb) "profilo seeweb")
+    (expect (builtins.elem "opencode/skills/root-cause-debugging" default) "nessun ID in conflitto con Superpowers")
+    (expect (!builtins.elem "opencode/AGENTS.md" withSeeweb) "agentsMd = false")
     (expect (builtins.length bad == 1) "skill inesistente fa fallire l'assertion")
   ];
 in

@@ -5,7 +5,6 @@
 #   imports = [ inputs.myskills.homeManagerModules.opencode ];
 #   programs.myskills.opencode = {
 #     enable = true;
-#     superpowers = true;          # salta le skill già fornite da Superpowers
 #     profiles = [ "core" ];       # aggiungi "seeweb" per lo stack Django/SvelteKit
 #   };
 self:
@@ -25,10 +24,7 @@ let
     if builtins.pathExists file then builtins.filter (l: l != "") clean
     else throw "myskills: profilo '${name}' inesistente in opencode/profiles/";
 
-  overlap = readProfile "superpowers-overlap";
-
-  skills = lib.subtractLists (lib.optionals cfg.superpowers overlap)
-    (lib.unique (lib.concatMap readProfile ([ "core" ] ++ cfg.profiles) ++ cfg.extraSkills));
+  skills = lib.unique (lib.concatMap readProfile ([ "core" ] ++ cfg.profiles) ++ cfg.extraSkills);
 
   agents = builtins.attrNames (lib.filterAttrs (n: t: t == "regular" && lib.hasSuffix ".md" n)
     (builtins.readDir "${src}/opencode/agents"));
@@ -49,12 +45,6 @@ in
       default = [ ];
       example = [ "keycloak-oidc-patterns" ];
       description = "Skill singole di plugins/alex-dev-skills/skills/ da aggiungere ai profili.";
-    };
-
-    superpowers = lib.mkOption {
-      type = lib.types.bool;
-      default = false;
-      description = "Salta le skill già fornite dal plugin Superpowers (opencode/profiles/superpowers-overlap.txt).";
     };
 
     agentsMd = lib.mkOption {

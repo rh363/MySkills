@@ -14,7 +14,7 @@ Le versioni si riferiscono al plugin `alex-dev-skills` e al marketplace.
 
 - Supporto OpenCode: `install-opencode.sh` installa skill, agent e `AGENTS.md`
   globale in `~/.config/opencode/`, con profili (`core`, `seeweb`), modalità
-  symlink o copia, `--superpowers`, `--dry-run` e `--uninstall`.
+  symlink o copia, `--dry-run` e `--uninstall`.
 - Modulo home-manager (`homeManagerModules.opencode`) nel nuovo `flake.nix`.
 - `opencode/AGENTS.md`: regole globali per Go, operator Kubernetes, TDD e
   hexagonal, sotto le 60 righe.
@@ -25,6 +25,9 @@ Le versioni si riferiscono al plugin `alex-dev-skills` e al marketplace.
 
 ### Changed
 
+- **Breaking**: la skill `systematic-debugging` si chiama ora
+  `root-cause-debugging`, per non andare in conflitto con l'omonima skill di
+  Superpowers in OpenCode, dove le skill non hanno namespace.
 - README riorganizzato con le istruzioni per entrambi i tool.
 - Descrizioni di marketplace e plugin aggiornate.
 
