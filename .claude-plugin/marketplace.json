@@ -5,14 +5,14 @@
     "url": "https://github.com/rh363"
   },
   "metadata": {
-    "description": "Agent skills personali per sviluppo polyglot (Python/Go/TS) con focus su hexagonal architecture, Celery, Keycloak/OIDC e pratiche di sicurezza. Ispirato ai pattern di obra/superpowers e Addy Osmani, adattato allo stack Seeweb.",
-    "version": "0.1.0"
+    "description": "Agent skills personali per sviluppo polyglot (Go/Python/TS) con focus su TDD, hexagonal architecture, sicurezza e Kubernetes. Funzionano in Claude Code (marketplace) e in OpenCode (install-opencode.sh o modulo home-manager).",
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "alex-dev-skills",
       "source": "./plugins/alex-dev-skills",
-      "description": "Bundle di 14 skill + 3 agent: TDD prove-it, systematic debugging, context engineering, OWASP security, git worktrees, secrets hygiene, hexagonal architecture (generica + Django Ninja), frontend SvelteKit SPA, Celery idempotency, Keycloak/OIDC patterns, API contract-first, dependency upgrade discipline, SemVer + Keep a Changelog. Agent: tdd-bug-fixer, security-reviewer, release-bumper.",
+      "description": "Bundle di 16 skill + 3 agent: TDD prove-it, systematic debugging, context engineering, OWASP security, git worktrees, secrets hygiene, hexagonal architecture (generica + Django Ninja), frontend SvelteKit SPA, Celery idempotency, Keycloak/OIDC patterns, API contract-first, dependency upgrade discipline, SemVer + Keep a Changelog, docs per chi arriva da zero, commenti nei file di configurazione. Agent: tdd-bug-fixer, security-reviewer, release-bumper.",
       "category": "development",
       "keywords": [
         "tdd",
@@ -26,15 +26,20 @@
         "typescript",
         "django",
         "sveltekit",
-        "semver"
+        "semver",
+        "opencode"
       ]
     },
     {
       "name": "secondbrain",
       "source": "./plugins/secondbrain",
-      "description": "Plugin Cowork per gestire il second brain",
+      "description": "Second brain su Obsidian: struttura del vault, standup mattutino, checkpoint di sessione, teardown serale, rollup e weekly review.",
       "category": "secondbrain",
-      "keywords": []
+      "keywords": [
+        "obsidian",
+        "second-brain",
+        "daily-notes"
+      ]
     }
   ]
 }

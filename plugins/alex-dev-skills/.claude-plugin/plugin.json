@@ -1,7 +1,7 @@
 {
   "name": "alex-dev-skills",
-  "version": "0.1.0",
-  "description": "14 skill + 3 agent di sviluppo per stack polyglot Python/Go/TypeScript. Include hexagonal architecture (generica + specializzata Django Ninja), frontend SvelteKit SPA, contract-first API, dependency discipline, versioning/changelog e sicurezza battle-tested.",
+  "version": "0.2.0",
+  "description": "16 skill + 3 agent di sviluppo per stack polyglot Go/Python/TypeScript, installabili anche in OpenCode. Include TDD, debugging sistematico, hexagonal architecture (generica + Django Ninja), contract-first API, dependency discipline, versioning/changelog, sicurezza, scrittura di docs e commenti nei file di configurazione.",
   "author": {
     "name": "Alex Massaroni",
     "url": "https://github.com/rh363"
@@ -27,6 +27,8 @@
     "django",
     "django-ninja",
     "sveltekit",
-    "svelte"
+    "svelte",
+    "opencode",
+    "documentation"
   ]
 }

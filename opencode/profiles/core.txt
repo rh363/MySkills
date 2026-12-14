@@ -1,0 +1,13 @@
+# Skill installate di default per OpenCode.
+# Una skill per riga, il nome è la cartella in plugins/alex-dev-skills/skills/.
+# Tieni la lista corta: i modelli open source piccoli si confondono con troppe skill.
+tdd-prove-it
+systematic-debugging
+hexagonal-architecture
+api-contract-first
+semver-keepachangelog
+secrets-hygiene
+git-worktrees
+dependency-upgrade-discipline
+docs-for-newcomers
+config-file-comments
