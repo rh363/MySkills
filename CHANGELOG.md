@@ -8,6 +8,14 @@ Le versioni si riferiscono al plugin `alex-dev-skills` e al marketplace.
 
 ## [Unreleased]
 
+### Security
+
+- Agent OpenCode: tolta da `tdd-bug-fixer` la regola `"*": allow`, che
+  scavalcava le conferme globali (git push, sudo, rm -rf, kubectl...) e i deny
+  sui `.env`. Gli agent ora aggiungono solo restrizioni; `security-reviewer`
+  può eseguire anche `git status` e `go vet`. `scripts/validate.py` rifiuta
+  gli allow su `"*"`.
+
 ## [0.2.0] - 2026-12-14
 
 ### Added

@@ -24,6 +24,12 @@ permissions:
   - action: shell
     resource: "govulncheck*"
     effect: allow
+  - action: shell
+    resource: "git status*"
+    effect: allow
+  - action: shell
+    resource: "go vet*"
+    effect: allow
   - action: read
     resource: "*.env"
     effect: deny
