@@ -3,9 +3,8 @@ description: Correggi un bug, un test rotto o un comportamento errato con la pip
 mode: subagent
 steps: 80
 permissions:
-  - action: "*"
-    resource: "*"
-    effect: allow
+  # Solo restrizioni: niente "*" allow, così valgono le conferme globali
+  # (in OpenCode vince l'ultima regola e quelle dell'agent vengono dopo).
   - action: subagent
     resource: "*"
     effect: deny

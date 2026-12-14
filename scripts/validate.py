@@ -130,6 +130,10 @@ def check_opencode_agents() -> None:
                 errors.append(f"{rel(agent)}: regola {i} deve avere solo action, resource, effect")
             elif rule["effect"] not in EFFECTS:
                 errors.append(f"{rel(agent)}: regola {i} ha effect '{rule['effect']}'")
+            elif rule["effect"] == "allow" and rule["action"] in ("*", "shell", "edit") and rule["resource"] == "*":
+                # Vince l'ultima regola e quelle dell'agent seguono le globali:
+                # un allow su "*" scavalcherebbe le conferme (ask) globali.
+                errors.append(f"{rel(agent)}: regola {i} concede {rule['action']} su \"*\"; gli agent devono solo restringere")
 
         # Il corpo deve restare allineato alla versione Claude Code dello stesso agent.
         twin = DEV_PLUGIN / "agents" / agent.name
