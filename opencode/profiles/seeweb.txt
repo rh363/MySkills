@@ -1,0 +1,7 @@
+# Skill opzionali, specifiche dello stack Python/Django/SvelteKit/Keycloak.
+# Si installano solo con: ./install-opencode.sh --profile seeweb
+hexagonal-python-django
+celery-idempotency
+frontend-sveltekit-spa
+owasp-security-focused
+keycloak-oidc-patterns

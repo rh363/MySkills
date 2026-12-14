@@ -44,6 +44,14 @@ Checklist finale di cosa deve essere vero quando la skill è stata applicata.
 - **Limite token**: ogni `SKILL.md` deve stare **sotto 5000 token** (limite Claude Code per skill attivata).
   - Se superi → **splitta** la skill in due focalizzate. Non troncare.
 - **Anti-rationalization**: tabella a 2 colonne (Scusa | Realtà) è il formato che funziona meglio.
+- **`name` uguale al nome della cartella**, kebab-case, max 64 caratteri: OpenCode ricava l'ID della skill dal percorso.
+- **`description` sotto i 1024 caratteri**. Se contiene `: ` va tra virgolette, altrimenti il frontmatter YAML non è valido.
+
+## OpenCode
+
+Una skill nuova non finisce in OpenCode finché non la aggiungi a un profilo in `opencode/profiles/`. Mettila in `core.txt` solo se è generica e la usi spesso: ogni skill in più è rumore per i modelli piccoli. Le skill legate a uno stack vanno in un profilo opzionale.
+
+Se modifichi il corpo di un agent in `plugins/alex-dev-skills/agents/`, aggiorna anche la sua copia in `opencode/agents/` (cambia solo il frontmatter e le righe iniziali che caricano le skill). `scripts/validate.py` controlla che i corpi coincidano.
 
 ## Cosa NON includere
 
@@ -57,10 +65,11 @@ Checklist finale di cosa deve essere vero quando la skill è stata applicata.
 Prima di aprire il PR:
 
 ```bash
+nix flake check             # oppure: python3 scripts/validate.py
 claude plugin validate .
 ```
 
-Fix di tutti i warning.
+Fix di tutti gli errori. Gli avvisi sulla lunghezza vanno risolti splittando la skill.
 
 ## Test
 

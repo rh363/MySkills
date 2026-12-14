@@ -1,0 +1,20 @@
+# Controlli su ogni push e pull request: frontmatter di skill e agent,
+# profili OpenCode, shellcheck dello script di installazione e test del
+# modulo home-manager. Tutto passa da `nix flake check`.
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  flake-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - run: nix flake check --print-build-logs
