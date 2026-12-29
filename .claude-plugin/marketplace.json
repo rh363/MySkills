@@ -29,17 +29,6 @@
         "semver",
         "opencode"
       ]
-    },
-    {
-      "name": "secondbrain",
-      "source": "./plugins/secondbrain",
-      "description": "Second brain su Obsidian: struttura del vault, standup mattutino, checkpoint di sessione, teardown serale, rollup e weekly review.",
-      "category": "secondbrain",
-      "keywords": [
-        "obsidian",
-        "second-brain",
-        "daily-notes"
-      ]
     }
   ]
 }

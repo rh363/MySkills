@@ -22,6 +22,11 @@ Le versioni si riferiscono al plugin `alex-dev-skills` e al marketplace.
 - `semver-keepachangelog`: `Context`, `Decision` e `Consequences` degli ADR sono
   in prosa. Le voci del CHANGELOG restano elenchi.
 
+### Removed
+
+- Plugin `secondbrain` (skill e comando `/schedule` per Obsidian): progetto
+  abbandonato.
+
 ### Security
 
 - Agent OpenCode: tolta da `tdd-bug-fixer` la regola `"*": allow`, che

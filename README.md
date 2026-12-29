@@ -2,10 +2,7 @@
 
 Skill e agent di sviluppo personali per stack polyglot (Go/Python/TypeScript), utilizzabili in **Claude Code** (marketplace di plugin) e in **OpenCode** (script di installazione o modulo home-manager).
 
-Il repo contiene due plugin:
-
-- `alex-dev-skills`: 17 skill + 3 agent di sviluppo (TDD, debugging, hexagonal architecture, sicurezza, release, docs).
-- `secondbrain`: skill per gestire un second brain su Obsidian (standup, teardown, rollup, weekly review). Solo Claude Code.
+Il repo contiene il plugin `alex-dev-skills`: 17 skill + 3 agent di sviluppo (TDD, debugging, hexagonal architecture, sicurezza, release, docs).
 
 - **Autore**: Alex Massaroni ([rh363](https://github.com/rh363))
 - **Licenza**: MIT
@@ -152,11 +149,10 @@ Gli agent orchestrano più skill in una pipeline obbligata. Sono invocati esplic
 MySkills/
 ├── .claude-plugin/marketplace.json      # marketplace Claude Code
 ├── plugins/
-│   ├── alex-dev-skills/                 # sorgente unica di skill e agent
-│   │   ├── .claude-plugin/plugin.json
-│   │   ├── skills/<17 skill>/SKILL.md
-│   │   └── agents/<3 agent>.md          # formato Claude Code
-│   └── secondbrain/                     # solo Claude Code
+│   └── alex-dev-skills/                 # sorgente unica di skill e agent
+│       ├── .claude-plugin/plugin.json
+│       ├── skills/<17 skill>/SKILL.md
+│       └── agents/<3 agent>.md          # formato Claude Code
 ├── opencode/
 │   ├── AGENTS.md                        # regole globali per OpenCode
 │   ├── agents/<2 agent>.md              # formato OpenCode V2 (permissions, steps)
