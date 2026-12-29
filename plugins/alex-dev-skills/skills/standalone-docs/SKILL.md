@@ -23,11 +23,22 @@ Il lettore è un tecnico competente che **non ha letto la chat**. Sa cos'è un j
 Nell'ordine:
 
 1. **Apertura, 2–4 frasi**: cos'è il sistema e a cosa serve ("X è il servizio che…"), qual è il problema, qual è la conclusione o la richiesta al lettore.
-2. **Contesto**: gli elementi coinvolti, ognuno con nome reale e una frase su cosa fa.
+2. **Contesto**: come funziona oggi, raccontato seguendo il flusso. Ogni elemento entra in scena quando serve, con il nome reale e cosa fa.
 3. **Contenuto**: analisi o proposta. Accanto a ogni numero, se è misurato o stimato. Per ogni scelta, il motivo.
 4. **Prossimi passi o decisione richiesta**, se ce ne sono.
 
 Ogni tab si capisce anche aperta da sola: nomina il sistema e rispiega in una frase gli elementi che usa.
+
+## Racconta, non elencare
+
+Ogni sezione è scritta in **paragrafi che raccontano**: da dove si parte, cosa succede, perché è un problema, quale idea lo risolve e cosa comporta. Ogni frase si aggancia alla precedente con il suo legame logico ("perché", "quindi", "per questo", "in cambio"). Vale per contesto, analisi, idee, alternative, rischi e conclusioni: tre alternative sono un paragrafo che le confronta e arriva alla scelta, non tre punti.
+
+Paragrafi brevi, 2–5 frasi, un concetto ciascuno. I titoli aiutano a orientarsi; il grassetto a inizio paragrafo non sostituisce il racconto.
+
+Due contenuti hanno una forma propria:
+
+- **Passi da eseguire in ordine** → elenco numerato.
+- **Gli stessi dati per più elementi** (tempi, costi, prima/dopo) → tabella, con il testo che dice cosa se ne ricava.
 
 ## Nomi e alias
 
@@ -50,8 +61,9 @@ Se lo strumento che scrive su Google Docs non sa creare tab, dillo e consegna un
 **Prima**:
 
 ```markdown
-Il mega-build è lento per QEMU. Con l'opzione B scende a 5 min e sblocca
-anche il gate.
+- Mega-build: 21 min, lento per QEMU
+- Opzione B: 5 min
+- Vantaggi: sblocca anche il gate
 ```
 
 **Dopo**:
@@ -75,6 +87,7 @@ Rileggi il file dall'inizio come un collega di un altro team:
 2. Il sistema stesso e ogni job, servizio o macchina hanno una frase che dice cosa fa, al primo uso in quella tab?
 3. Ogni affermazione è nella chat, nel codice o in una misura? Ciò che è solo proposto è scritto come proposto, non come già fatto?
 4. Il testo non nomina la conversazione né sé stesso ("come discusso", "questo documento è pensato per chi…")?
-5. Ogni tab descrittiva è sotto le 800 parole **contate**?
+5. Ogni elenco puntato rimasto: si può raccontare in un paragrafo? Se sì, riscrivilo.
+6. Ogni tab descrittiva è sotto le 800 parole **contate**?
 
 Nel messaggio di consegna riporta le parole di ogni tab e i `[da confermare]` rimasti.
