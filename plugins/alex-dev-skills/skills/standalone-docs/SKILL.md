@@ -33,7 +33,7 @@ Ogni tab si capisce anche aperta da sola: nomina il sistema e rispiega in una fr
 
 Ogni sezione è scritta in **paragrafi che raccontano**: da dove si parte, cosa succede, perché è un problema, quale idea lo risolve e cosa comporta. Ogni frase si aggancia alla precedente con il suo legame logico ("perché", "quindi", "per questo", "in cambio"). Vale per contesto, analisi, idee, alternative, rischi e conclusioni: tre alternative sono un paragrafo che le confronta e arriva alla scelta, non tre punti.
 
-Paragrafi brevi, 2–5 frasi, un concetto ciascuno. I titoli aiutano a orientarsi; il grassetto a inizio paragrafo non sostituisce il racconto.
+Paragrafi brevi, 2–5 frasi, un concetto ciascuno. I titoli aiutano a orientarsi; il grassetto a inizio paragrafo non sostituisce il racconto. Il racconto collega i fatti che hai: cause, numeri ed effetti che non ti risultano non si aggiungono per rendere fluido il testo.
 
 Due contenuti hanno una forma propria:
 

@@ -15,6 +15,13 @@ Le versioni si riferiscono al plugin `alex-dev-skills` e al marketplace.
   ogni tab sotto le 800 parole.
   `opencode/AGENTS.md` la richiama.
 
+### Changed
+
+- `docs-for-newcomers`: le parti che spiegano sono raccontate in paragrafi;
+  procedure, prerequisiti e reference restano elenchi e tabelle.
+- `semver-keepachangelog`: `Context`, `Decision` e `Consequences` degli ADR sono
+  in prosa. Le voci del CHANGELOG restano elenchi.
+
 ### Security
 
 - Agent OpenCode: tolta da `tdd-bug-fixer` la regola `"*": allow`, che

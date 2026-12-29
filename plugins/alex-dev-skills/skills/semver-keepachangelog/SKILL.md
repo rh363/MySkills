@@ -143,10 +143,12 @@ Migriamo i workflow long-running (>5 min) a Temporal. Celery resta per task
 idempotenti brevi.
 
 ## Consequences
-- +: observability nativa, retry policy ricche, workflow versioning
-- -: nuovo runtime da operare, learning curve
-- -: migrazione incrementale (stimata 6 mesi)
+Otteniamo observability nativa, retry policy ricche e versioning dei workflow.
+In cambio dobbiamo operare un nuovo runtime e impararlo, e per i circa 6 mesi
+di migrazione incrementale i due sistemi convivranno.
 ```
+
+`Context`, `Decision` e `Consequences` sono **prosa**: raccontano il problema, la scelta e cosa si guadagna in cambio di cosa, a chi non era presente alla discussione. Il racconto collega i fatti che hai: cause, numeri ed effetti che non ti risultano non si aggiungono per rendere fluido il testo. Le voci del CHANGELOG invece restano elenchi.
 
 Gli ADR sono **append-only**: una decisione superata si marca `Superseded by ADR-NNNN`, non si riscrive.
 
