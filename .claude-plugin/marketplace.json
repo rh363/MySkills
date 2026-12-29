@@ -12,7 +12,7 @@
     {
       "name": "alex-dev-skills",
       "source": "./plugins/alex-dev-skills",
-      "description": "Bundle di 16 skill + 3 agent: TDD prove-it, systematic debugging, context engineering, OWASP security, git worktrees, secrets hygiene, hexagonal architecture (generica + Django Ninja), frontend SvelteKit SPA, Celery idempotency, Keycloak/OIDC patterns, API contract-first, dependency upgrade discipline, SemVer + Keep a Changelog, docs per chi arriva da zero, commenti nei file di configurazione. Agent: tdd-bug-fixer, security-reviewer, release-bumper.",
+      "description": "Bundle di 17 skill + 3 agent: TDD prove-it, systematic debugging, context engineering, OWASP security, git worktrees, secrets hygiene, hexagonal architecture (generica + Django Ninja), frontend SvelteKit SPA, Celery idempotency, Keycloak/OIDC patterns, API contract-first, dependency upgrade discipline, SemVer + Keep a Changelog, docs per chi arriva da zero, documenti leggibili senza la chat, commenti nei file di configurazione. Agent: tdd-bug-fixer, security-reviewer, release-bumper.",
       "category": "development",
       "keywords": [
         "tdd",

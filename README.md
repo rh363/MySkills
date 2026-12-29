@@ -4,7 +4,7 @@ Skill e agent di sviluppo personali per stack polyglot (Go/Python/TypeScript), u
 
 Il repo contiene due plugin:
 
-- `alex-dev-skills`: 16 skill + 3 agent di sviluppo (TDD, debugging, hexagonal architecture, sicurezza, release, docs).
+- `alex-dev-skills`: 17 skill + 3 agent di sviluppo (TDD, debugging, hexagonal architecture, sicurezza, release, docs).
 - `secondbrain`: skill per gestire un second brain su Obsidian (standup, teardown, rollup, weekly review). Solo Claude Code.
 
 - **Autore**: Alex Massaroni ([rh363](https://github.com/rh363))
@@ -13,7 +13,7 @@ Il repo contiene due plugin:
 
 ## Perché esiste
 
-I bundle di skill generici (1400+ skill) sono rumorosi e portano rischi di sicurezza. I repo full-stack TS-centric non coprono il mio stack (Python/Go backend + SvelteKit/Flutter frontend). `MySkills` è il compromesso: **16 skill + 3 agent**, ognuna pensata per essere usata almeno una volta a settimana, riscritte da zero ispirandosi a fonti battle-tested ([obra/superpowers](https://github.com/obra/superpowers), [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), [anthropics/skills](https://github.com/anthropics/skills)).
+I bundle di skill generici (1400+ skill) sono rumorosi e portano rischi di sicurezza. I repo full-stack TS-centric non coprono il mio stack (Python/Go backend + SvelteKit/Flutter frontend). `MySkills` è il compromesso: **17 skill + 3 agent**, ognuna pensata per essere usata almeno una volta a settimana, riscritte da zero ispirandosi a fonti battle-tested ([obra/superpowers](https://github.com/obra/superpowers), [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), [anthropics/skills](https://github.com/anthropics/skills)).
 
 Vedi [ATTRIBUTIONS.md](ATTRIBUTIONS.md) per le attribuzioni di ispirazione.
 
@@ -32,7 +32,7 @@ Claude Code attiverà automaticamente le skill rilevanti in base a quello che st
 
 OpenCode legge le skill da `~/.config/opencode/skills/`, gli agent da `~/.config/opencode/agents/` e le regole globali da `~/.config/opencode/AGENTS.md`. Questo repo installa lì:
 
-- le **skill del profilo `core`** ([opencode/profiles/core.txt](opencode/profiles/core.txt)): 10 skill generiche. La lista è corta apposta, perché i modelli open source più piccoli scelgono male quando le skill sono tante;
+- le **skill del profilo `core`** ([opencode/profiles/core.txt](opencode/profiles/core.txt)): 11 skill generiche. La lista è corta apposta, perché i modelli open source più piccoli scelgono male quando le skill sono tante;
 - gli agent **`tdd-bug-fixer`** e **`security-reviewer`** in formato OpenCode, con permessi espliciti ([opencode/agents/](opencode/agents/));
 - un **`AGENTS.md` globale** di meno di 60 righe con le regole di lavoro: Go, operator Kubernetes, TDD, hexagonal ([opencode/AGENTS.md](opencode/AGENTS.md)).
 
@@ -92,7 +92,7 @@ Le opzioni sono documentate in [nix/hm-module.nix](nix/hm-module.nix). Il modulo
 - I nomi delle skill non coincidono con quelli di [Superpowers](https://github.com/obra/superpowers), quindi puoi installare entrambi. `root-cause-debugging` si chiamava `systematic-debugging` fino alla 0.1.0 ed è stata rinominata perché OpenCode identifica le skill solo per nome.
 - `context-engineering` e `release-bumper` restano solo per Claude Code: la prima parla di `CLAUDE.md`, il secondo non è ancora stato portato.
 
-## Le 16 skill
+## Le 17 skill
 
 ### Core — universali
 
@@ -123,6 +123,7 @@ Le opzioni sono documentate in [nix/hm-module.nix](nix/hm-module.nix). Il modulo
 | Skill | Quando scatta |
 |---|---|
 | [`docs-for-newcomers`](plugins/alex-dev-skills/skills/docs-for-newcomers/SKILL.md) | README, docs tecniche, manuali, runbook: testi concisi e completi per chi non conosce il progetto. |
+| [`standalone-docs`](plugins/alex-dev-skills/skills/standalone-docs/SKILL.md) | Analisi, proposte, design doc e Google Docs: chiari per chi non ha letto la chat, senza alias, ogni tab sotto i 5 minuti (800 parole). |
 | [`config-file-comments`](plugins/alex-dev-skills/skills/config-file-comments/SKILL.md) | Commenti in YAML, TOML, `.env`, `values.yaml` Helm, INI: brevi, utili, senza storia né appunti. |
 
 ### Custom Seeweb — il differenziatore
@@ -153,7 +154,7 @@ MySkills/
 ├── plugins/
 │   ├── alex-dev-skills/                 # sorgente unica di skill e agent
 │   │   ├── .claude-plugin/plugin.json
-│   │   ├── skills/<16 skill>/SKILL.md
+│   │   ├── skills/<17 skill>/SKILL.md
 │   │   └── agents/<3 agent>.md          # formato Claude Code
 │   └── secondbrain/                     # solo Claude Code
 ├── opencode/

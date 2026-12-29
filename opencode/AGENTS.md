@@ -21,6 +21,7 @@ commenti nel codice in inglese.
    funzionare".
 6. **Passi piccoli.** Un commit = una cosa, conventional commits
    (`feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:`).
+7. **Documenti per altri** (analisi, proposte, Google Docs): skill `standalone-docs`.
 
 Se le skill Superpowers sono disponibili, segui il loro flusso:
 `brainstorming` → `writing-plans` → `subagent-driven-development` →

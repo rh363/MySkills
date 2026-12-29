@@ -8,6 +8,12 @@ Le versioni si riferiscono al plugin `alex-dev-skills` e al marketplace.
 
 ## [Unreleased]
 
+### Added
+
+- Skill `standalone-docs` (profilo `core`): documenti descrittivi leggibili da
+  chi non ha seguito la chat, senza alias, ogni tab sotto le 800 parole.
+  `opencode/AGENTS.md` la richiama.
+
 ### Security
 
 - Agent OpenCode: tolta da `tdd-bug-fixer` la regola `"*": allow`, che

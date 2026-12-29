@@ -10,4 +10,5 @@ secrets-hygiene
 git-worktrees
 dependency-upgrade-discipline
 docs-for-newcomers
+standalone-docs
 config-file-comments
