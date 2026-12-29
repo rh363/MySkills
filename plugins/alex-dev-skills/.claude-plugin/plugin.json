@@ -1,7 +1,7 @@
 {
   "name": "alex-dev-skills",
   "version": "0.2.0",
-  "description": "16 skill + 3 agent di sviluppo per stack polyglot Go/Python/TypeScript, installabili anche in OpenCode. Include TDD, debugging sistematico, hexagonal architecture (generica + Django Ninja), contract-first API, dependency discipline, versioning/changelog, sicurezza, scrittura di docs e commenti nei file di configurazione.",
+  "description": "17 skill + 3 agent di sviluppo per stack polyglot Go/Python/TypeScript, installabili anche in OpenCode. Include TDD, debugging sistematico, hexagonal architecture (generica + Django Ninja), contract-first API, dependency discipline, versioning/changelog, sicurezza, scrittura di docs e commenti nei file di configurazione.",
   "author": {
     "name": "Alex Massaroni",
     "url": "https://github.com/rh363"

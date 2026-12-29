@@ -35,6 +35,7 @@ Le seguenti skill non hanno una fonte diretta di ispirazione esterna — sono st
 - `celery-idempotency` — idempotency per task Celery con pattern Django + PostgreSQL specifici
 - `keycloak-oidc-patterns` — integrazione Keycloak/OIDC per progetti interni
 - `docs-for-newcomers` — regole di scrittura per README, manuali e runbook
+- `standalone-docs` — regole per documenti descrittivi leggibili fuori dalla chat
 - `config-file-comments` — regole per i commenti nei file di configurazione
 
 ## Licenze

@@ -6,7 +6,6 @@ Questo plugin è pensato come **toolset personale**. Contributi esterni sono ben
 
 - **Apri una issue** per discutere la skill. Evita di scrivere contenuto che potrebbe essere rifiutato per scope.
 - Verifica che non ci sia già una skill simile.
-- Confronta con il backlog nel README del progetto (sezione "Backlog skill future" in Obsidian) per capire cosa è in roadmap.
 
 ## Formato di una skill
 

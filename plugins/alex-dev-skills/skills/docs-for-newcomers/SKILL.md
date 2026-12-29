@@ -32,6 +32,13 @@ La doc non è un diario di sviluppo né un appunto per te.
 - **Termini definiti** al primo uso, o un link a dove sono definiti.
 - Percorsi, nomi di file, variabili e valori **reali e completi**, non "il solito file".
 
+## Spiegare e istruire
+
+Ogni sezione fa una di queste due cose, e la forma dipende da quale:
+
+- **Spiega** (cos'è, come funziona, perché è fatto così, quando serve) → **paragrafi che raccontano**, legati da "perché", "quindi", "in cambio". Vale anche per ciò che il sistema fa in sequenza: "Quando applichi un `Bucket`, l'operator confronta la spec con l'ultima applicata. Se è cambiata, chiama lo storage e poi aggiorna lo stato." Più motivi di design si raccontano uno dopo l'altro in frasi complete, senza etichette in grassetto a inizio paragrafo. Il racconto collega i fatti che hai: cause, numeri ed effetti che non ti risultano non si aggiungono per rendere fluido il testo.
+- **Istruisce o si consulta** (passi del lettore, prerequisiti, opzioni, errori comuni) → passi numerati, elenchi e tabelle, da scorrere mentre si lavora.
+
 ## Cosa togliere
 
 - **Appunti e storia**: "come abbiamo fatto per staging", "prima usavamo X", "l'ho sistemato perché…". Vanno nel changelog o in un ADR.
@@ -114,4 +121,5 @@ Rileggi la pagina come se fossi nuovo nel team:
 2. C'è un termine, un percorso o un nome che conosce solo chi l'ha scritto?
 3. Ogni comando è copiabile e ha un modo per verificarne l'esito?
 4. C'è storia o ragionamento personale? → spostalo o toglilo.
-5. Posso tagliare una frase senza perdere informazione? → tagliala.
+5. Le parti che spiegano sono raccontate in paragrafi, non spezzate in punti?
+6. Posso tagliare una frase senza perdere informazione? → tagliala.
